@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page Arquitetura</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+      <header>
+        <div id="logoheader">
+            <div class="logo-logo"> </div>
+            <a>Arquitetura & Design</a>
+        </div>
+
+        <div id="bottonsheader"> 
+            <a class="botton-header"> Projetos </a>
+            <a class="botton-header"> Serviços </a>
+            <a class="botton-header"> Sobre </a>
+            <a class="botton-header"> Contato </a>
+        </div>  
+        <div id="sheetheader">
+            <button class="btnheader">Solicitar Orçamento</button>
+        </div>
+    </header>
+    
+    <div id="strokeline"> </div>
+    
+    <div id="body-container">
+        <div id="first-container">
+            <main>
+                <div class="text-box">
+                    <h1 id="titlemain">Arquitetura que <br> Transforma <br> Espaços </h1>
+                    <p id="textmain"> Criamos projetos inovadores que combinam <br>
+                        estética contemporânea com funcionalidade <br>excepcional.<br>
+                        <br>Cada espaço é uma oportunidade de <br>
+                        expressar visão e propósito.
+                    </p>
+                </div>
+                <div id="btnbox">
+                    <button class="btnprojeto">Ver Projetos →</button>
+                    <button class="btncontato">Entrar em Contato</button>
+                </div>
+            </main>
+            <div id="imgcontainer">
+                <img class="imgbox" src="images/01.jpg" alt="Imagem de uma casa moderna">
+
+            </div>
+        </div>
+    </div>
+    
+    <div id="serviçoscontainer-main">
+            <div id="serviçoscontainer">
+                <div id="nossos-serviços">
+                        <h1 id="titleserviços">Nossos Serviços</h1>    
+                        <div id="strokeline-container"> </div>
+                    
+                    <div id="box-space">
+                        <div id="serviçoboxe">
+                            <img class="svgmargin" src="icons/brush-03.svg" alt="Ícone de design">
+                            <h2>Conceito & Design</h2>
+                            <p>Desenvolvemos conceitos inovadores<br>
+                            que refletem sua visão e valores,<br>
+                            criando identidades espaciais únicas.</p>
+                        </div>
+                        <div id="serviçoboxe">
+                            <img class="svgmargin" src="icons/bank.svg" alt="Ícone de planejamento">
+                            <h2>Projeto Executivo</h2>
+                            <p>Detalhamento completo com <br>
+                            especificações técnicas precisas para <br>
+                            garantir execução perfeita.</p>
+                        </div>
+                        <div id="serviçoboxe">
+                            <img class="svgmargin" src="icons/ruler.svg" alt="Ícone de consultoria">
+                            <h2>Gestão de Obra</h2>
+                            <p>Acompanhamento integral da construção,<br>
+                            garantindo qualidade e cumprimento de <br>
+                            prazos.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+    </div>
+
+
+    <div id="carrossel-container">
+        <div id="nossos-projetos">
+            <h1 class="titulo-carrossel">Nossos Projetos</h1>
+             <div id="strokeline-container-silver"> </div>
+            <div id="carrossel">
+                <div id="div-cards"> 
+                    <img id="casaum" class="card" src="images/hum_terreo.jpg" alt="">
+                    <img id="casadois" class="card" src="images/Projeto-de-tijolos-ecologicos-padrao-minha-casa-minha-vida-com-suite.jpg" alt="">
+                    <img id="casatres" class="card" src="images/01.jpg" alt="">
+                </div>
+            </div>   
+        </div>    
+    </div>
+    <div id="setas" >
+            <img id="seta-esquerda" onclick="RolarParaEsquerda()" class="seta" src="./icons/seta-esquerda.svg" alt="">
+            <img id="seta-direita" onclick="RolarParaDireita()" class="seta" src="./icons/Seta-direita.svg" alt="">
+    </div>
+
+
+    <div id="container-final">
+        <div id="contato-formulario-container">
+            <div id="box-dividido">
+                        <div id="texto-informacoes">
+                            <h1 class="h1-contato">Entre em Contato</h1>
+                            
+                                <p>Estamos prontos para transformar sua visão em realidade.<br>
+                                Envie-nos uma mensagem e entraremos em contato em breve.</p>                   
+                                <h1> Email </h1>
+                                <p>contato@arquitetura.com</p>
+                                <h1>Telefone</h1>
+                                <p>+55 (11) 99999-9999</p>
+                                <h1>Endereço</h1>
+                                <p>Av. Paulista, 1000<br>
+                        </div>
+                <div id="box-interna">
+
+                    <div id="formulario-bg">                  
+                        <div id="formulario">
+                            <form action="https://api.sheetmonkey.io/form/3YGAEdEXPsvEBp5BqnYsHj" method="post">
+                                <div id="botões-formulario">
+                                    <input id="botão-formulario" type="text" placeholder="Nome" name="Name" required> <br>
+                                    <input id="botão-formulario" type="Email" placeholder="Email" name="Email" required> <br>
+                                    <input id="botão-formulario" type="tel" placeholder="Telefone" name="Tel" required> <br>
+                                    <input type="hidden" name="Created" value="x-sheetmonkey-current-date-time" />
+                                </div>
+                                <button class="botão-enviar" type="submit" id="btn-contactform">Enviar Mensagem</button>
+                            
+                            </form>
+                        </div>
+                    </div>    
+                </div>
+            </div>
+        </div>           
+    </div>
+
+<script src="index.js"></script>
+</body>
+</html>
